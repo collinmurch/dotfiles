@@ -1,4 +1,8 @@
 *
 !.gitignore
-!skills/nushell/
-!skills/nushell/**
+!skills/
+!skills/diagrams/
+!skills/diagrams/**
+skills/diagrams/node_modules/
+skills/diagrams/dist/
+skills/diagrams/.claude/

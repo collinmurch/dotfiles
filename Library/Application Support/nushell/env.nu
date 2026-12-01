@@ -5,6 +5,7 @@ $env.DEV = $"($env.HOME)/Developer"
 load-env {
     "BAT_THEME": "Poimandres"
     "EDITOR": "zed --wait"
+    "PUPPETEER_EXECUTABLE_PATH": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
     "LS_COLORS": $'$([
         "di=38;2;141;221;255",    # directory
         "ln=38;2;145;180;213",    # symbolic link

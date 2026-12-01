@@ -2,6 +2,7 @@ export DEV=$HOME/Developer
 
 export BAT_THEME="Poimandres"
 export EDITOR="zed --wait"
+export PUPPETEER_EXECUTABLE_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
 export GOPATH="$HOME/go"
 export PYTHONPATH="$DEV/python"

@@ -21,7 +21,8 @@
       "allowWrite": ["/private/tmp"]
     },
     "excludedCommands": [
-      "make *"
+      "make *",
+      "rex *"
     ]
   },
   "autoMode": {

@@ -16,6 +16,8 @@ let
     nil
     nixd
     imagemagick
+    mermaid-cli
+    chafa
     emacsPackages.pbcopy
     texlive.combined.scheme-full
   ];
