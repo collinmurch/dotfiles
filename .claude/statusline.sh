@@ -90,4 +90,4 @@ for part in "${parts[@]}"; do
   fi
 done
 
-printf '\t%s' "$joined"
+printf '%s' "$joined"
