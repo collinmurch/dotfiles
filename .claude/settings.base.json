@@ -19,7 +19,10 @@
     },
     "filesystem": {
       "allowWrite": ["/private/tmp"]
-    }
+    },
+    "excludedCommands": [
+      "make *"
+    ]
   },
   "autoMode": {
     "environment": ["$defaults"]
@@ -45,5 +48,6 @@
   "disableBundledSkills": true,
   "syncClaudeAiSkills": false,
   "syncClaudeAiPlugins": false,
-  "feedbackDrafts": "off"
+  "feedbackDrafts": "off",
+  "tui": "default"
 }
