@@ -5,9 +5,12 @@
   },
   "buffer_font_size": 14,
   "ui_font_size": 16,
-  "markdown_preview_font_size": 16,
   "buffer_font_family": "TX-02",
   "buffer_font_fallbacks": ["JetBrains Mono"],
+  "markdown_preview": {
+    "font_size": 16,
+    "limit_content_width": false
+  },
   "theme": "Poimandres (custom)",
   "helix_mode": true,
   "use_system_window_tabs": true,
