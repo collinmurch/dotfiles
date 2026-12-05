@@ -31,9 +31,7 @@ defaults write NSGlobalDomain ApplePressAndHoldEnabled -bool false
 defaults write NSGlobalDomain KeyRepeat -int 1
 defaults write NSGlobalDomain InitialKeyRepeat -int 10
 
-# Require password immediately after sleep or screen saver begins
-defaults write com.apple.screensaver askForPassword -int 1
-defaults write com.apple.screensaver askForPasswordDelay -int 0
+sysadminctl -screenLock immediate -password -
 
 # Save screenshots in PNG format (other options: BMP, GIF, JPG, PDF, TIFF)
 defaults write com.apple.screencapture type -string "png"
@@ -85,3 +83,9 @@ git config --global core.excludesfile ~/.gitignore
 # Stop some accessories from opening .dmg installers
 defaults delete com.apple.frameworks.diskimages auto-open-ro-root
 defaults delete com.apple.frameworks.diskimages auto-open-rw-root
+
+# Power: on AC, display off after 30 min but never system-sleep
+sudo pmset -c displaysleep 30 sleep 0
+
+# Power: on battery, display off after 30 min, system sleep after 60 min
+sudo pmset -b displaysleep 30 sleep 60
