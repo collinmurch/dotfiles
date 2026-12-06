@@ -8,8 +8,7 @@ alias nixdev = nix develop --command nu
 
 alias dev = cd $"($env.HOME)/Developer"
 alias docs = cd $"($env.HOME)/Documents"
-alias godev = cd $"($env.HOME)/Developer/go"
-alias jsdev = cd $"($env.HOME)/Developer/javascript"
+alias kb = cd $"($env.HOME)/Developer/knowledge-base"
 alias nuconfig = cd $"($nu.default-config-dir)"
 
 alias wtadd = git worktree add
