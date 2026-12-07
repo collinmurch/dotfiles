@@ -15,7 +15,7 @@
     "autoAllowBashIfSandboxed": true,
     "enableWeakerNetworkIsolation": true,
     "network": {
-      "allowedDomains": ["api.github.com"]
+      "allowedDomains": ["github.com", "api.github.com"]
     },
     "filesystem": {
       "allowWrite": ["/private/tmp"]
