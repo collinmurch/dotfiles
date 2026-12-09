@@ -1,2 +1,1 @@
-prefix_rule(pattern=["make"], decision="allow")
 prefix_rule(pattern=["rex"], decision="allow")
