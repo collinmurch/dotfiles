@@ -668,6 +668,40 @@
                 <string>#a6accd</string>
             </dict>
         </dict>
+        <!-- Codex falls back to a hardcoded blue without these scopes -->
+        <dict>
+            <key>name</key>
+            <string>Markdown inline code</string>
+            <key>scope</key>
+            <string>markup.inline.raw.string.markdown, markup.raw.inline.markdown</string>
+            <key>settings</key>
+            <dict>
+                <key>foreground</key>
+                <string>#5DE4c7</string>
+            </dict>
+        </dict>
+        <dict>
+            <key>name</key>
+            <string>Markdown link</string>
+            <key>scope</key>
+            <string>markup.underline.link.markdown</string>
+            <key>settings</key>
+            <dict>
+                <key>foreground</key>
+                <string>#ADD7FF</string>
+            </dict>
+        </dict>
+        <dict>
+            <key>name</key>
+            <string>Codex UI accent</string>
+            <key>scope</key>
+            <string>codex.accent</string>
+            <key>settings</key>
+            <dict>
+                <key>foreground</key>
+                <string>#5DE4c7</string>
+            </dict>
+        </dict>
     </array>
     <key>uuid</key>
     <string>D8D5E82E-3D5B-46B5-B38E-8C841C21347D</string>

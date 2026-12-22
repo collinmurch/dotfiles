@@ -20,10 +20,10 @@ workspace_roots = { "/private/tmp" = true }
 memories = false
 apps = false
 prevent_idle_sleep = true
-multi_agent = true
 
 [tui]
 notifications = false
 status_line = ["current-dir", "git-branch", "context-remaining", "reasoning"]
+terminal_title = ["thread-name"]
 theme = "Poimandres"
 fullscreen_transcript = false
