@@ -6,7 +6,6 @@
   },
   "permissions": {
     "defaultMode": "auto",
-    "denyInsteadOfPrompting": true,
     "blockWritesOutsideWorkingDirectories": true
   },
   "sandbox": {
@@ -15,24 +14,15 @@
     "autoAllowBashIfSandboxed": true,
     "enableWeakerNetworkIsolation": true,
     "network": {
-      "allowedDomains": [
-        "github.com",
-        "api.github.com"
-      ]
+      "allowedDomains": ["github.com", "api.github.com"]
     },
     "filesystem": {
-      "allowWrite": [
-        "/private/tmp"
-      ]
+      "allowWrite": ["/private/tmp"]
     },
-    "excludedCommands": [
-      "rex *"
-    ]
+    "excludedCommands": ["rex *"]
   },
   "autoMode": {
-    "environment": [
-      "$defaults"
-    ]
+    "environment": ["$defaults"]
   },
   "statusLine": {
     "type": "command",
