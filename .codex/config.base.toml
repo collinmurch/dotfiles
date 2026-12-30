@@ -17,11 +17,12 @@ network = { enabled = true }
 workspace_roots = { "/private/tmp" = true }
 
 [features]
-plugins = true
 remote_plugin = false
-memories = false
 apps = false
 prevent_idle_sleep = true
+
+[plugins._default]
+enabled = false
 
 [skills.bundled]
 enabled = false

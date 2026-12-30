@@ -10,7 +10,6 @@
   },
   "sandbox": {
     "enabled": true,
-    "allowUnsandboxedCommands": true,
     "autoAllowBashIfSandboxed": true,
     "enableWeakerNetworkIsolation": true,
     "network": {
@@ -21,9 +20,6 @@
     },
     "excludedCommands": ["rex *"]
   },
-  "autoMode": {
-    "environment": ["$defaults"]
-  },
   "statusLine": {
     "type": "command",
     "command": "$HOME/.claude/statusline.sh"
@@ -32,9 +28,7 @@
     "CLAUDE_CODE_DISABLE_FEEDBACK_SURVEY": "1"
   },
   "skipDangerousModePermissionPrompt": true,
-  "lsp": false,
   "promptSuggestionEnabled": false,
-  "alwaysThinkingEnabled": true,
   "effortLevel": "high",
   "autoMemoryEnabled": false,
   "theme": "custom:poimandres",
@@ -44,7 +38,6 @@
   "disableBundledSkills": true,
   "syncClaudeAiSkills": false,
   "syncClaudeAiPlugins": false,
-  "feedbackDrafts": "off",
   "tui": "default",
   "allowedMcpServers": [
     {
