@@ -36,6 +36,19 @@ defaults write com.apple.desktopservices DSDontWriteUSBStores -bool true
 /usr/libexec/PlistBuddy -c "Set :FK_StandardViewSettings:IconViewSettings:arrangeBy grid" ~/Library/Preferences/com.apple.finder.plist
 /usr/libexec/PlistBuddy -c "Set :StandardViewSettings:IconViewSettings:arrangeBy grid" ~/Library/Preferences/com.apple.finder.plist
 
+# Spotlight: skip agent histories and caches, which change constantly (terminal needs Full Disk Access)
+spotlight_config=/System/Volumes/Data/.Spotlight-V100/VolumeConfiguration.plist
+if sudo plutil -lint -s "$spotlight_config"; then
+  spotlight_changed=false
+  for dir in ~/.claude ~/.codex ~/.gemini ~/.cache; do # .gemini is Antigravity
+    if ! sudo /usr/libexec/PlistBuddy -c "Print :Exclusions" "$spotlight_config" 2>/dev/null | grep -qE "^ *$dir/?$"; then
+      sudo /usr/libexec/PlistBuddy -c "Add :Exclusions array" "$spotlight_config" 2>/dev/null
+      sudo /usr/libexec/PlistBuddy -c "Add :Exclusions: string $dir" "$spotlight_config" && spotlight_changed=true
+    fi
+  done
+  $spotlight_changed && sudo killall mds # restarts automatically and rereads the list
+fi
+
 # Don't auto-open mounted .dmg installers
 defaults delete com.apple.frameworks.diskimages auto-open-ro-root
 defaults delete com.apple.frameworks.diskimages auto-open-rw-root
