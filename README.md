@@ -58,8 +58,15 @@ This setup includes encrypted **TX-02 (Berkely Mono)** fonts that are optionally
 
 A list of defaults & functionality explanations I prefer can be set with `/bin/zsh config_macos.sh`, which I wouldn't recommend just running. I'll probably migrate this to [nix-darwin](https://github.com/nix-darwin/nix-darwin) at some point.
 
-### Raycast
+### Switchblade
 
-1. Export settings under **Advanced** from previous machine
-2. Import them under the same tab on a new machine
-3. Check to make sure scripts are loaded from `~/Developer/scripts`
+[Switchblade](https://github.com/anomalyco/switchblade) is configured by `.config/switchblade`, which stow links to `~/.config/switchblade`.
+
+1. Run stow before opening Switchblade for the first time; if `~/.config/switchblade` already exists, quit the app and move that directory away first
+2. Grant Accessibility access under **Privacy & Security** so window management works
+3. Turn on launch at login in Switchblade's settings; macOS stores that one, not the config
+
+- Quit Switchblade before editing or pulling `overrides.tsv`; the app only reads it at launch and rewrites it (dropping comments) when a setting changes
+- `overrides.tsv` leaves out some settings that are at their default
+- Scripts in `.config/switchblade/scripts` are links to `Developer/scripts`; add a link there to expose a new one
+- `weather.tsv` (location) and `opencode.password` are deliberately ignored

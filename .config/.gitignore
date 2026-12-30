@@ -13,6 +13,12 @@
 !helix/**
 !rex/
 !rex/**
+!switchblade/
+!switchblade/**
+switchblade/.claude/
+switchblade/opencode.password*
+switchblade/weather.tsv
+switchblade/*.tmp.*
 !zed/
 !zed/**
 !zsh/

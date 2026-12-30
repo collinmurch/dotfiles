@@ -1,0 +1,47 @@
+# switchblade-overrides v2
+H	cmd:clipboard	9	6	⌃⌘Z
+H	cmd:window_bottom_half	10	38	⌃⇧J
+H	cmd:window_bottom_left_quarter	10	34	⌃⇧I
+H	cmd:window_bottom_right_quarter	10	35	⌃⇧P
+H	cmd:window_center_third	10	30	⌃⇧]
+H	cmd:window_first_third	10	33	⌃⇧[
+H	cmd:window_first_two_thirds	10	41	⌃⇧;
+H	cmd:window_last_third	10	42	⌃⇧\\
+H	cmd:window_last_two_thirds	10	39	⌃⇧'
+H	cmd:window_left_half	10	4	⌃⇧H
+H	cmd:window_maximize	10	36	⌃⇧↵
+H	cmd:window_almost_maximize	10	49	⌃⇧Space
+H	cmd:window_next_display	10	47	⌃⇧.
+H	cmd:window_previous_display	10	43	⌃⇧,
+H	cmd:window_restore	10	51	⌃⇧⌫
+H	cmd:window_right_half	10	37	⌃⇧L
+H	cmd:window_top_half	10	40	⌃⇧K
+H	cmd:window_top_left_quarter	10	32	⌃⇧U
+H	cmd:window_top_right_quarter	10	31	⌃⇧O
+K	cmd+space
+D	0
+B	1
+MN	1
+C	1
+Q	1
+CT	0
+WG	8
+WC	displays
+U	1
+V	1
+CS	1
+LP	1
+I	com.1password.1password
+I	com.agilebits.onepassword7
+I	com.kitlangton.deadbolt
+I	ly.anoma.deadbolt
+I	com.apple.passwords
+I	com.apple.keychainaccess
+I	com.bitwarden.desktop
+I	org.keepassxc.keepassxc
+F	1
+L	0
+T	1
+G	1
+GM	0
+W	1

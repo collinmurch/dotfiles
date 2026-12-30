@@ -1,6 +1,6 @@
 # Developer
 
-Scripts, skills, and other development tools. Some scripts work with Raycast if you add this repository as a "Script Commands" directory from within "Extensions".
+Scripts, skills, and other development tools. Some scripts are also Switchblade commands, linked from `.config/switchblade/scripts`; their `@raycast` headers still work with Raycast too.
 
 **Tracking policy:**
 
