@@ -27,7 +27,7 @@ prevent_idle_sleep = true
 enabled = false
 
 [tui]
-terminal_title = ["thread-name", "project-name"]
+terminal_title = ["thread-name"]
 notifications = false
 status_line = ["current-dir", "git-branch", "context-remaining", "reasoning"]
 theme = "Poimandres"
