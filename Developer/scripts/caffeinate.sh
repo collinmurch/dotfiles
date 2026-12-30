@@ -17,6 +17,6 @@ if pgrep -x "caffeinate" > /dev/null; then
     killall caffeinate
     echo "no longer caffeinated"
 else
-    /usr/bin/caffeinate -i &
+    /usr/bin/caffeinate -i >/dev/null 2>&1 &
     echo "caffeinated ☕"
 fi

@@ -14,7 +14,7 @@
 # @raycast.authorURL https://collinmurch.com
 
 caller=$(ps -o comm= $PPID)
-if [[ "$caller" == *"Raycast" ]]; then
+if [[ "$caller" == *"Raycast"* || "$caller" == *"switchblade"* ]]; then
     pbpaste | textutil -convert txt -stdin -stdout -encoding UTF-8 | pbcopy
 else
     cat - | textutil -convert txt -stdin -stdout -encoding UTF-8
