@@ -17,9 +17,14 @@ network = { enabled = true }
 workspace_roots = { "/private/tmp" = true }
 
 [features]
+plugins = true
+remote_plugin = false
 memories = false
 apps = false
 prevent_idle_sleep = true
+
+[skills.bundled]
+enabled = false
 
 [tui]
 terminal_title = ["thread-name", "project-name"]
